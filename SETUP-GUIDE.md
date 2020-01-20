@@ -112,8 +112,9 @@ $ sudo vi ejabberd.yml
 </pre>
 <h4>Content of my configuration file</h4>
 <b><i>The ejabberd user should have access to all xmlrpc command</i></b></p>
+`4444444`
 <pre>
 <code>
-`4444444`
+
 </code>
 </pre>
