@@ -32,3 +32,36 @@ Ejabberd will be installed in the /opt folder, so change your directory to this 
 `$ cd /opt/`
 
 `$ ls`
+
+To check if installation was successful, you should have the following folders ejabberd, ejabberd-19.09
+
+In the ejabberd directory, you should have the following folders conf, database, logs.
+
+In the ejabberd-19.09 directory, you should have the following folders bin, doc, lib, logs.
+
+### Step 4: Install MySQL
+
+`$ wget http://repo.mysql.com/mysql-apt-config_0.8.12-1_all.deb `
+
+`$ sudo dpkg -i mysql-apt-config_0.8.12-1_all.deb`
+
+During the installation of MySQL apt config package. Select the first line as showing in below screenshot and press enter. Here you can select MySQL version (8.0 or 5.7) to install on your system. Choose version 5.7 After that Select, the last line with text Ok and press enter to complete this.
+
+![](https://user-images.githubusercontent.com/60041160/72706616-c073ca80-3b5e-11ea-909c-84c1b6f0ff92.png)
+
+![](https://user-images.githubusercontent.com/60041160/72706603-b94cbc80-3b5e-11ea-8d83-029d51d3c7b7.png)
+
+Your system is ready for the MySQL installation. Run the following commands to install MySQL
+
+`$ sudo apt install mysql-server`
+
+### Step 5: Secure MySQL Installation
+
+```
+$ sudo mysql_secure_installation
+$ sudo mysql
+mysql> SELECT user,authentication_string,plugin,host FROM mysql.user;
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+mysql> FLUSH PRIVILEGES;
+mysql> exit
+```
