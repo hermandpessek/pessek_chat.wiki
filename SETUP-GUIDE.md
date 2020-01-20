@@ -60,9 +60,20 @@ During the installation of MySQL apt config package. Select the first line as sh
 <p>
 <img src="https://user-images.githubusercontent.com/60041160/72706603-b94cbc80-3b5e-11ea-8d83-029d51d3c7b7.png">
 </p>
+<p>Your system is ready for the MySQL installation. Run the following commands to install MySQL</p>
+<pre>
+<code>
+$ sudo apt install mysql-server
+</code>
+</pre>
 <h3>Step 5: Secure MySQL Installation</h3>
 <pre>
 <code>
 $ sudo mysql_secure_installation
+$ sudo mysql
+mysql> SELECT user,authentication_string,plugin,host FROM mysql.user;
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';
+mysql> FLUSH PRIVILEGES;
+mysql> exit
 </code>
 </pre>
