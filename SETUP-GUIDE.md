@@ -442,7 +442,7 @@ $ sudo iptables -A INPUT -p tcp --dport 4560 -j ACCEPT
 
 `$ sudo /opt/ejabberd-19.09/bin/ejabberdctl register admin conversejs.elgg.org AdminPassword`
 
-### Step 10: Now You can access ejabberd_web_admin
+### Step 10: Now You can access ejabberd_web_admin (we should accept self-signed certificate)
 
 ```
 https://server_ip_address_or_hostname:5443/ws
@@ -450,3 +450,15 @@ http://server_ip_address_or_hostname:5280/ws
 https://server_ip_address_or_hostname:5443/bosh
 http://server_ip_address_or_hostname:5280/bosh
 ```
+
+### Step 11: Now you can navigate to your eJabberd Web Admin interface
+
+```
+https://server_hostname:5443/admin
+http://server_hostname:5280/admin
+```
+
+![](https://user-images.githubusercontent.com/60041160/72727466-4ad22380-3b8b-11ea-83fd-c314cf610ef5.png)
+
+![](https://user-images.githubusercontent.com/60041160/72727491-53c2f500-3b8b-11ea-88f0-c9bf66f0270c.png)
+
