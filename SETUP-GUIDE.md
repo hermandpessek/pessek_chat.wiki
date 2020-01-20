@@ -11,13 +11,20 @@
 <h2>Installation and configuration of the ejabberd XMPP Server in Ubuntu 18.04</h2>
 <p>In this tutorial we are using the 64 bit deb package</p>
 
-<h3>Step 1: Download ejabberd</h3>
+<h3>Step 1: Download Ejabberd</h3>
 <p>Download the deb package from <a href="https://www.process-one.net/en/ejabberd/downloads/" target="_blank" > https://www.process-one.net/en/ejabberd/downloads/</a>
 OR alternatively, use wget to download</p2>
 
 <pre>
 <code>
-wget -O ejabberd_19.09.1-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09.1-0_amd64.deb
+$ wget -O ejabberd_19.09.1-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09.1-0_amd64.deb
 </code>
 </pre>
 
+<h3>Step 2: Check glibc version </h3>
+For Ubuntu, Debian. Ejabberd requires glibc 2.13 or newer.
+<pre>
+<code>
+$ ldd --version
+</code>
+</pre>
