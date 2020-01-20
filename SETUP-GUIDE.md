@@ -89,4 +89,8 @@ mysql> FLUSH PRIVILEGES;
 </code>
 </pre>
 <h3>Step 7: Import the MySQL schema</h3>
+<pre>
+<code>
 $ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/mysql.sql
+</code>
+</pre>
