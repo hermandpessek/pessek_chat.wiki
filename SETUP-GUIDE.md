@@ -435,3 +435,18 @@ modules:
 $ sudo iptables -A INPUT -p tcp --dport 5222 -j ACCEPT
 $ sudo iptables -A INPUT -p tcp --dport 4560 -j ACCEPT
 ```
+
+### Step 10: Admin account registration for host conversejs.elgg.org
+
+`sudo /opt/ejabberd-19.09/bin/start`
+
+`$ sudo /opt/ejabberd-19.09/bin/ejabberdctl register admin conversejs.elgg.org AdminPassword`
+
+### Step 10: Now You can access ejabberd_web_admin
+
+```
+https://server_ip_address_or_hostname:5443/ws
+http://server_ip_address_or_hostname:5280/ws
+https://server_ip_address_or_hostname:5443/bosh
+http://server_ip_address_or_hostname:5280/bosh
+```
