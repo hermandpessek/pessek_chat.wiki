@@ -48,9 +48,18 @@ $ ls
 <h3>Step 4: Install MySQL</h3>
 <pre>
 <code>
-$ sudo apt-get install mysql-server-5.7
+$ wget http://repo.mysql.com/mysql-apt-config_0.8.12-1_all.deb 
+$ sudo dpkg -i mysql-apt-config_0.8.12-1_all.deb
 </code>
 </pre>
+<p>
+During the installation of MySQL apt config package. Select the first line as showing in below screenshot and press enter. Here you can select MySQL version (8.0 or 5.7) to install on your system. Choose version 5.7 After that Select, the last line with text Ok and press enter to complete this.</p>
+<p>
+<img src="https://user-images.githubusercontent.com/60041160/72706616-c073ca80-3b5e-11ea-909c-84c1b6f0ff92.png">
+</p>
+<p>
+<img src="https://user-images.githubusercontent.com/60041160/72706603-b94cbc80-3b5e-11ea-8d83-029d51d3c7b7.png">
+</p>
 <h3>Step 5: Secure MySQL Installation</h3>
 <pre>
 <code>
