@@ -113,46 +113,41 @@ $ sudo vi ejabberd.yml
 <h4>Content of my configuration file</h4>
 <b><i>The ejabberd user should have access to all xmlrpc command</i></b></p>
 ```yaml
-###
-###'           ejabberd configuration file
-###
-### The parameters used in this configuration file are explained at
-###
-###       https://docs.ejabberd.im/
-###
-### The configuration file is written in YAML.
-### *******************************************************
-### *******           !!! WARNING !!!               *******
-### *******     YAML IS INDENTATION SENSITIVE       *******
-### ******* MAKE SURE YOU INDENT SECTIONS CORRECTLY *******
-### *******************************************************
-### Refer to http://en.wikipedia.org/wiki/YAML for the brief description.
-###
-
-hosts:
-  - "conversejs.elgg.org"
-
-loglevel: 4
-log_rotate_size: 10485760
-log_rotate_date: ""
-log_rotate_count: 1
-log_rate_limit: 100
-
+# For ejabberd >= 17.12
 certfiles:
-  - "/opt/ejabberd/conf/server.pem"
-##  - "/etc/letsencrypt/live/localhost/fullchain.pem"
-##  - "/etc/letsencrypt/live/localhost/privkey.pem"
+  - "/etc/ejabberd/*.pem"
 
-ca_file: "/opt/ejabberd/conf/cacert.pem"
+listen:
+  # [...]
+  -
+    module: ejabberd_http
+    port: 8443
+    tls: true
+    # For ejabberd < 17.12 only
+    # certfile: "/etc/ejabberd/certificate.pem"
+    # dhfile: "/etc/ejabberd/dh-parameters.pem"
+    # ciphers: "ECDH:DH:!MEDIUM:!3DES:!aNULL:!eNULL@STRENGTH"
+    # protocol_options:
+    #  - "no_sslv3"
+    #  - "cipher_server_preference"
+    #  - "no_compression"
+    request_handlers:
+      "upload": mod_http_upload
+    custom_headers:
+      "Access-Control-Allow-Origin": "*"
+      "Access-Control-Allow-Methods": "OPTIONS, HEAD, GET, PUT"
+      "Access-Control-Allow-Headers": "Authorization"
+      "Access-Control-Allow-Credentials": "true"
 
-commands_admin_access: xmlrpc_access
-
-host_config:
-  "conversejs.elgg.org":
-     auth_method: sql
-     sql_type: mysql
-     sql_server: "localhost"
-     sql_database: "ejabberd"
-     sql_username: "ejabberd"
-     sql_password: "ejabberd"
-     sql_port: 3306
+modules:
+  # [...]
+  mod_http_upload:
+    name: "HTTP File Upload"
+    access: local
+    max_size: 104857600 # 100 MiB.
+    file_mode: "0640"
+    dir_mode: "2750"
+    docroot: "/var/www/upload/@HOST@"
+    put_url: "https://@HOST@:8443/upload"
+    thumbnail: false
+```
