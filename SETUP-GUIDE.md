@@ -428,3 +428,10 @@ modules:
 ### End:
 ### vim: set filetype=yaml tabstop=8
 ```
+
+### Step 9: Iptables configuration
+
+```
+$ sudo iptables -A INPUT -p tcp --dport 5222 -j ACCEPT
+$ sudo iptables -A INPUT -p tcp --dport 4560 -j ACCEPT
+```
