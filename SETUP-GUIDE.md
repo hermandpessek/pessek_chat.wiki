@@ -35,3 +35,12 @@ Install Ejabberd using the following command:
 $ sudo dpkg -i ejabberd_19.09.1-0_amd64.deb
 </code>
 </pre>
+<p>Ejabberd will be installed in the /opt folder, so change your directory to this folder.</p>
+<pre>
+<code>
+$ cd /opt/
+$ ls
+</code>
+</pre>
+
+
