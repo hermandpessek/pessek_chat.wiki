@@ -17,7 +17,7 @@ OR alternatively, use wget to download</p2>
 
 <pre>
 <code>
-$ wget -O ejabberd_19.09-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09-0_amd64.deb
+$ wget -O ejabberd_19.09-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09/ejabberd_19.09-0_amd64.deb
 </code>
 </pre>
 
@@ -42,9 +42,9 @@ $ cd /opt/
 $ ls
 </code>
 </pre>
-<p>To check if installation was successful, you should have the following folders ejabberd, ejabberd-19.09.1</p>
+<p>To check if installation was successful, you should have the following folders ejabberd, ejabberd-19.09</p>
 <p>In the ejabberd directory, you should have the following folders conf, database, logs.</p>
-<p>In the ejabberd-19.09.1 directory, you should have the following folders bin, doc, lib, logs.</p>
+<p>In the ejabberd-19.09 directory, you should have the following folders bin, doc, lib, logs.</p>
 <h3>Step 4: Install MySQL</h3>
 <pre>
 <code>
@@ -89,4 +89,4 @@ mysql> FLUSH PRIVILEGES;
 </code>
 </pre>
 <h3>Step 7: Import the MySQL schema</h3>
-$ mysql –u root -p
+$ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/mysql.sql
