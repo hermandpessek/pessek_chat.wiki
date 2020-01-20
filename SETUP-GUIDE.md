@@ -99,8 +99,9 @@ $ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/my
 <ul>
     <li>ejabberd_xmlrpc</li>mod_muc
     <li>ejabberd_http (mod_bosh, ejabberd_http_ws, ejabberd_web_admin, mod_http_api, mod_http_upload, ejabberd_oauth)</li>
-    <li>mod_muc, mod_mam etc. Have a look on my configuration file, you will see all enabled modules</li>
+    <li>mod_muc, mod_mam etc. <i>Have a look on my configuration file, you will see all enabled modules</i></li>
 </ul>
+<p>In the following configaration file, the host is conversejs.elgg.org</p>
 <pre>
 <code>
 $ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/mysql.sql
