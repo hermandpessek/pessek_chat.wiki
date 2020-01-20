@@ -112,3 +112,11 @@ $ sudo vi ejabberd.yml
 </pre>
 <h4>Content of my configuration file</h4>
 <b><i>The ejabberd user should have access to all xmlrpc command</i></b></p>
+(({certfiles:
+  - "/opt/ejabberd/conf/server.pem"
+##  - "/etc/letsencrypt/live/localhost/fullchain.pem"
+##  - "/etc/letsencrypt/live/localhost/privkey.pem"
+
+ca_file: "/opt/ejabberd/conf/cacert.pem"
+
+commands_admin_access: xmlrpc_access}))
