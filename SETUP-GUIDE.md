@@ -14,6 +14,10 @@
 <h3>Step 1: Download ejabberd</h3>
 <p>Download the deb package from <a href="https://www.process-one.net/en/ejabberd/downloads/" target="_blank" > https://www.process-one.net/en/ejabberd/downloads/</a>
 OR alternatively, use wget to download</p2>
-`wget -O ejabberd_19.09.1-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09.1-0_amd64.deb`
 
+<pre>
+<code>
+wget -O ejabberd_19.09.1-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09.1-0_amd64.deb
+</code>
+</pre>
 
