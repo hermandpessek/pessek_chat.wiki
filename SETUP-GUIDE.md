@@ -112,6 +112,32 @@ $ sudo vi ejabberd.yml
 </pre>
 <h4>Content of my configuration file</h4>
 <b><i>The ejabberd user should have access to all xmlrpc command</i></b></p>
+```yaml
+###
+###'           ejabberd configuration file
+###
+### The parameters used in this configuration file are explained at
+###
+###       https://docs.ejabberd.im/
+###
+### The configuration file is written in YAML.
+### *******************************************************
+### *******           !!! WARNING !!!               *******
+### *******     YAML IS INDENTATION SENSITIVE       *******
+### ******* MAKE SURE YOU INDENT SECTIONS CORRECTLY *******
+### *******************************************************
+### Refer to http://en.wikipedia.org/wiki/YAML for the brief description.
+###
+
+hosts:
+  - "conversejs.elgg.org"
+
+loglevel: 4
+log_rotate_size: 10485760
+log_rotate_date: ""
+log_rotate_count: 1
+log_rate_limit: 100
+
 certfiles:
   - "/opt/ejabberd/conf/server.pem"
 ##  - "/etc/letsencrypt/live/localhost/fullchain.pem"
@@ -120,3 +146,13 @@ certfiles:
 ca_file: "/opt/ejabberd/conf/cacert.pem"
 
 commands_admin_access: xmlrpc_access
+
+host_config:
+  "conversejs.elgg.org":
+     auth_method: sql
+     sql_type: mysql
+     sql_server: "localhost"
+     sql_database: "ejabberd"
+     sql_username: "ejabberd"
+     sql_password: "ejabberd"
+     sql_port: 3306
