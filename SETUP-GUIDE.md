@@ -17,7 +17,7 @@ OR alternatively, use wget to download</p2>
 
 <pre>
 <code>
-$ wget -O ejabberd_19.09.1-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09.1-0_amd64.deb
+$ wget -O ejabberd_19.09-0_amd64.deb https://www.process-one.net/downloads/downloads-action.php?file=/ejabberd/19.09.1/ejabberd_19.09-0_amd64.deb
 </code>
 </pre>
 
@@ -32,7 +32,7 @@ $ ldd --version
 Install Ejabberd using the following command:
 <pre>
 <code>
-$ sudo dpkg -i ejabberd_19.09.1-0_amd64.deb
+$ sudo dpkg -i ejabberd_19.09-0_amd64.deb
 </code>
 </pre>
 <p>Ejabberd will be installed in the /opt folder, so change your directory to this folder.</p>
@@ -88,4 +88,5 @@ mysql> GRANT ALL PRIVILEGES ON ejabberd.* TO 'ejabberd'@'localhost' WITH GRANT O
 mysql> FLUSH PRIVILEGES;
 </code>
 </pre>
-
+<h3>Step 7: Import the MySQL schema</h3>
+$ mysql –u root -p
