@@ -115,6 +115,34 @@ $ sudo vi ejabberd.yml
 `4444444`
 <pre>
 <code>
+###
+###'           ejabberd configuration file
+###
+### The parameters used in this configuration file are explained at
+###
+###       https://docs.ejabberd.im/
+###
+### The configuration file is written in YAML.
+### *******************************************************
+### *******           !!! WARNING !!!               *******
+### *******     YAML IS INDENTATION SENSITIVE       *******
+### ******* MAKE SURE YOU INDENT SECTIONS CORRECTLY *******
+### *******************************************************
+### Refer to http://en.wikipedia.org/wiki/YAML for the brief description.
+###
 
+hosts:
+  - "conversejs.elgg.org"
+
+loglevel: 4
+log_rotate_size: 10485760
+log_rotate_date: ""
+log_rotate_count: 1
+log_rate_limit: 100
+
+certfiles:
+  - "/opt/ejabberd/conf/server.pem"
+##  - "/etc/letsencrypt/live/localhost/fullchain.pem"
+##  - "/etc/letsencrypt/live/localhost/privkey.pem"
 </code>
 </pre>
