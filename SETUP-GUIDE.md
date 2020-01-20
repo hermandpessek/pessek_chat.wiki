@@ -77,3 +77,15 @@ mysql> FLUSH PRIVILEGES;
 mysql> exit
 </code>
 </pre>
+<h3>Step 6: MySQL database creation</h3>
+<p>We will use ejabberd with MySQL as a backend for persistent storage.</p>
+<pre>
+<code>
+$ mysql –u root -p
+mysql> CREATE DATABASE ejabberd;
+mysql> CREATE USER 'ejabberd'@'localhost' IDENTIFIED BY 'PASSWORD';
+mysql> GRANT ALL PRIVILEGES ON ejabberd.* TO 'ejabberd'@'localhost' WITH GRANT OPTION;
+mysql> FLUSH PRIVILEGES;
+</code>
+</pre>
+
