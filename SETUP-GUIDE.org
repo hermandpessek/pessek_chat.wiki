@@ -112,8 +112,7 @@ $ sudo vi ejabberd.yml
 </pre>
 <h4>Content of my configuration file</h4>
 <b><i>The ejabberd user should have access to all xmlrpc command</i></b></p>
-<pre><code>
-###
+=###
 ###'           ejabberd configuration file
 ###
 ### The parameters used in this configuration file are explained at
@@ -145,5 +144,4 @@ certfiles:
 
 ca_file: "/opt/ejabberd/conf/cacert.pem"
 
-commands_admin_access: xmlrpc_access
-</code></pre>
+commands_admin_access: xmlrpc_access=
