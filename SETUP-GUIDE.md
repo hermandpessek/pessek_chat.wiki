@@ -28,3 +28,10 @@ For Ubuntu, Debian. Ejabberd requires glibc 2.13 or newer.
 $ ldd --version
 </code>
 </pre>
+<h3>Step 3: Install Ejabberd</h3>
+Install Ejabberd using the following command:
+<pre>
+<code>
+$ sudo dpkg -i ejabberd_19.09.1-0_amd64.deb
+</code>
+</pre>
