@@ -65,3 +65,41 @@ mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'p
 mysql> FLUSH PRIVILEGES;
 mysql> exit
 ```
+
+### Step 6: MySQL database creation
+
+We will use ejabberd with MySQL as a backend for persistent storage.
+
+```
+$ mysql –u root -p
+mysql> CREATE DATABASE ejabberd;
+mysql> CREATE USER 'ejabberd'@'localhost' IDENTIFIED BY 'PASSWORD';
+mysql> GRANT ALL PRIVILEGES ON ejabberd.* TO 'ejabberd'@'localhost' WITH GRANT OPTION;
+mysql> FLUSH PRIVILEGES;
+```
+
+### Step 7: Import the MySQL schema
+
+`$ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/mysql.sql`
+
+### Step 8: Ejabberd configuration
+
+The following modules are mandatory
+
+* ejabberd_xmlrpc
+* ejabberd_http (mod_bosh, ejabberd_http_ws, ejabberd_web_admin, mod_http_api, mod_http_upload, ejabberd_oauth)
+* mod_muc, mod_mam etc.**_Have a look on my configuration file, you will see all enabled modules_**
+
+In the following configaration file, the host is **_conversejs.elgg.org_**
+
+**_The main configuration file is ejabberd.yml located in /opt/ejabberd/conf/_**
+
+```
+$ cd /opt/ejabberd/conf/
+$ sudo cp ejabberd.yml ejabberd.yml.back
+$ sudo vi ejabberd.yml
+```
+
+#### Content of my configuration file
+
+**_The ejabberd user should have access to all xmlrpc command_**
