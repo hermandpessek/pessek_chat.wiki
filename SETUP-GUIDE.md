@@ -99,11 +99,15 @@ $ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/my
 <ul>
     <li>ejabberd_xmlrpc</li>mod_muc
     <li>ejabberd_http (mod_bosh, ejabberd_http_ws, ejabberd_web_admin, mod_http_api, mod_http_upload, ejabberd_oauth)</li>
-    <li>mod_muc, mod_mam etc. <i>Have a look on my configuration file, you will see all enabled modules</i></li>
+    <li>mod_muc, mod_mam etc. <b><i>Have a look on my configuration file, you will see all enabled modules</i></b></li>
 </ul>
-<p>In the following configaration file, the host is conversejs.elgg.org</p>
+<p>In the following configaration file, the host is <b><i>conversejs.elgg.org</i></b></p>
+<p><b><i>The main configuration file is ejabberd.yml located in /opt/ejabberd/conf/</i></b></p>
 <pre>
 <code>
-$ mysql -u root -p ejabberd < /opt/ejabberd-19.09/lib/ejabberd-19.09/priv/sql/mysql.sql
+$ cd /opt/ejabberd/conf/
+$ sudo cp ejabberd.yml ejabberd.yml.back
+$ sudo vi ejabberd.yml
 </code>
 </pre>
+<h4>Content of my configuration file</h4>
