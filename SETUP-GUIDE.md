@@ -42,5 +42,7 @@ $ cd /opt/
 $ ls
 </code>
 </pre>
-
+<p>To check if installation was successful, you should have the following folders ejabberd, ejabberd-19.09.1</p>
+<p>In the ejabberd directory, you should have the following folders conf, database, logs.</p>
+<p>In the ejabberd-19.09.1 directory, you should have the following folders bin, doc, lib, logs.</p>
 
