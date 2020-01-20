@@ -45,4 +45,15 @@ $ ls
 <p>To check if installation was successful, you should have the following folders ejabberd, ejabberd-19.09.1</p>
 <p>In the ejabberd directory, you should have the following folders conf, database, logs.</p>
 <p>In the ejabberd-19.09.1 directory, you should have the following folders bin, doc, lib, logs.</p>
-
+<h3>Step 4: Install MySQL</h3>
+<pre>
+<code>
+$ sudo apt-get install mysql-server-5.7
+</code>
+</pre>
+<h3>Step 5: Secure MySQL Installation</h3>
+<pre>
+<code>
+$ sudo mysql_secure_installation
+</code>
+</pre>
