@@ -444,7 +444,7 @@ $ sudo iptables -A INPUT -p tcp --dport 4560 -j ACCEPT
 
 `$ sudo /opt/ejabberd-19.09/bin/ejabberdctl register admin conversejs.elgg.org AdminPassword`
 
-### Step 11: Now You can access ejabberd_web_admin (we should accept self-signed certificate)
+### Step 11: Now you can access ejabberd_web_admin (you must accept self-signed certificate for all bellow secure links)
 
 ```
 https://server_ip_address_or_hostname:5443/ws
