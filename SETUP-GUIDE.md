@@ -89,6 +89,7 @@ The following modules are mandatory
 * ejabberd_xmlrpc
 * ejabberd_http (mod_bosh, ejabberd_http_ws, ejabberd_web_admin, mod_http_api, mod_http_upload, ejabberd_oauth)
 * mod_muc, mod_mam etc.
+
 **_Have a look on my configuration file, you will see all enabled modules_**
 
 In the following configaration file, the host is **_conversejs.elgg.org_**
