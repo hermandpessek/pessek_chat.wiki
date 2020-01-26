@@ -1,7 +1,7 @@
 This document explains how to install and configure the pessek chat plugin on a Linux server.
 ## Summary
 
-* Installation and configuration of the ejabberd XMPP Server on Ubuntu
+### Installation and configuration of the ejabberd XMPP Server on Ubuntu
 * Installation
 * Configuration
 * MySQL database creation
