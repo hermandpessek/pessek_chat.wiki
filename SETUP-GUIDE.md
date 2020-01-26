@@ -464,8 +464,9 @@ http://server_hostname:5280/admin
 
 ![](https://user-images.githubusercontent.com/60041160/72727491-53c2f500-3b8b-11ea-88f0-c9bf66f0270c.png)
 
-
 ### Step 13: You ejabberd server is ready. So you can now install and configure pessek_chat plugin
+<div class="section" id="setup-plugin" markdown="1">
 
 ![](https://user-images.githubusercontent.com/60041160/72748207-e0cf7380-3bb6-11ea-8c1e-5ccefeb97fb8.png)
 
+</div>
